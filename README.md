@@ -41,14 +41,15 @@
 ```json
 {
   "name": "Junya Nakazato",
-  "job": "Front-End and Back-End Web Developer",
+  "job": "Web Engineer, Tech Lead",
   "live": "Naha, Okinawa, Japan",
-  "love": ["Coffee", "League of Legends", "GUILTY GEAR XX ΛCORE and Xrd"],
-  "frontend": ["React", "shadcn/ui", "Radix", "Material UI"],
-  "backend": ["Next.js", "Go", "Rails", "Java", "PHP", "Spring Framework"],
-  "mobile": ["React Native", "Objective-C", "App Center"],
-  "infrastructure": ["AWS", "ECS", "CloudFront", "Docker", "chef"],
-  "ops": ["Github Actions", "CircleCI", "New Relic", "Datadog", "Sentry"],
-  "tools": ["Neovim", "WezTerm", "Zsh", "XCode", "Vivaldi", "Vimperator"]
+  "agents": ["Claude", "Codex", "Muse", "T3 Code", "Grok Bot", "herdr"],
+  "frontend": ["TypeScript", "React", "Next.js", "Tailwind CSS", "shadcn/ui"],
+  "backend": ["TypeScript", "Next.js", "Node.js", "Go"],
+  "desktop": ["Tauri"],
+  "infrastructure": ["AWS", "Cloudflare", "Docker", "k3s"],
+  "ops": ["GitHub Actions", "Datadog", "Sentry"],
+  "tools": ["Neovim", "mise", "Rex", "Ghostty"],
+  "love": ["Coffee", "Granblue Fantasy", "League of Legends", "GUILTY GEAR XX ΛCORE and Xrd"]
 }
 ```
